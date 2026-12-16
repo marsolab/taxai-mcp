@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "taxai": {
+      "url": "https://mcp.taxai.tech/calculators",
+      "type": "http"
+    }
+  }
+}

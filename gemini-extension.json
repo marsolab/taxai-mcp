@@ -1,11 +1,15 @@
 {
   "name": "taxai-mcp",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Calculate UAE VAT, check VAT registration thresholds and estimate corporate tax with TaxAI.",
   "mcpServers": {
     "taxai": {
-      "httpUrl": "https://mcp.taxai.tech/mcp",
-      "includeTools": ["compute_vat_return", "assess_vat_registration", "estimate_corporate_tax"]
+      "httpUrl": "https://mcp.taxai.tech/calculators",
+      "includeTools": [
+        "compute_vat_return",
+        "assess_vat_registration",
+        "estimate_corporate_tax"
+      ]
     }
   }
 }
