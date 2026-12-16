@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marsolab/taxai",
+  "title": "TaxAI",
+  "description": "Estimate UAE taxes and review authorized company books, payment reports and compliance deadlines.",
+  "version": "0.3.0",
+  "websiteUrl": "https://taxai.tech/support/mcp/",
+  "repository": {"url":"https://github.com/marsolab/taxai-mcp","source":"github"},
+  "icons": [{"src":"https://taxai.tech/app-icon-512.png","mimeType":"image/png","sizes":["512x512"]}],
+  "remotes": [{"type":"streamable-http","url":"https://mcp.taxai.tech/mcp"}]
+}
